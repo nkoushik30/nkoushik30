@@ -1,0 +1,137 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Compact one-page layout
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}
+  {\vspace{-4pt}\scshape\raggedright\large}{}{0em}{}[\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+% Commands
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+\newcommand{\resumeSubheading}[4]{%
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small #3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% ===================== RESUME =====================
+
+\begin{document}
+
+% ---------- HEADING ----------
+\begin{center}
+  \textbf{\Huge \scshape Nelluri Koushik} \\ \vspace{1pt}
+  \small Bhimavaram, India $|$ \href{mailto:koushiknelluri827@gmail.com}{koushiknelluri827@gmail.com} $|$ +91 8309094146 \\
+  \href{https://www.linkedin.com/in/koushik-nelluri-3ba67a2ba/}{linkedin.com/in/NelluriKoushik} $|$
+  \href{https://github.com/nkoushik30}{github.com/nkoushik30}
+\end{center}
+
+% ---------- SUMMARY ----------
+\section*{Professional Summary}
+Computer Science student with strong proficiency in \textbf{Machine Learning} and \textbf{Data Analytics}. Consistently delivers measurable outcomes by improving data asset quality, performance, and reliability, including projects that achieved a \textbf{12\%} increase in model efficacy and a \textbf{10\%} reduction in prediction error.
+% ---------- SKILLS ----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small\item{
+    \textbf{Languages:} Java, Python, JavaScript, R \\
+    \textbf{Frameworks/Tech:} Firebase, TensorFlow, Scikit-learn, Pandas, Matplotlib \\
+    \textbf{Tools:} Jupyter Notebook, Colab Notebook, Git, VS Code \\
+    \textbf{Core Competencies:} Data Analysis, Predictive Modeling, Feature Engineering, Project Management \\
+  }
+\end{itemize}
+
+% ---------- EXPERIENCE ----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+  {Machine Learning Workshop}{Mar 2024 -- Jun 2024}
+  {Exploratory Data Analysis}{}
+  \resumeItemListStart
+    \resumeItem{Built and evaluated predictive models on \textbf{5+ datasets} for classification tasks using Python/Scikit-learn.}
+    \resumeItem{Boosted model efficacy by \textbf{12\%} through feature engineering and parameter tuning to prevent overfitting.}
+    \resumeItem{Attained an average R\textsuperscript{2} of \textbf{0.85} in regression tasks with Linear and Decision Tree models.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+  {Regression and Classification Analysis Project}{Dec 2024 -- Feb 2025}
+  {Independent Project | Python | Scikit-learn | Pandas | Matplotlib}{}
+  \resumeItemListStart
+    \resumeItem{Conducted hyperparameter tuning on Random Forest and Logistic Regression models, increasing predictive accuracy on sales forecasts by \textbf{18\%} and directly informing inventory planning.}
+    \resumeItem{Decreased prediction error (RMSE) by \textbf{10\%} through the engineering of \textbf{15 new features}.}
+    \resumeItem{Validated model generalization with a final R\textsuperscript{2} score of \textbf{0.82} on unseen test data.}
+   \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+% ---------- PROJECTS ----------
+\section{Projects}
+
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {DocsToSheets }{}
+    {Educational Web Platform }{}
+    \resumeItemListStart
+      \resumeItem{Engineered an educational web platform with interactive tutorials for MS Word and Excel, resulting in \textbf{90\%} of users reporting high ease-of-use.}
+      \resumeItem{Drove a \textbf{75\% increase in user engagement} by integrating a Firebase-powered personalized progress tracking system.}
+      \resumeItem{Quantified a direct impact on user skills, with \textbf{85\% of learners} reporting improved workflow \textbf{productivity}.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+% ---------- EDUCATION ----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Vishnu Institute of Technology, Bhimavaram}{2023 -- 2027}
+    {B.Tech in Computer Science and Engineering \textbf{(CGPA: 8.88/10)}}{}
+  \resumeSubheading
+    {Prathibha Junior College, Pernamitta}{2021 -- 2023}
+    {Intermediate \textbf{(Percentage: 95.7\%)}}{}
+  \resumeSubheading
+    {Sri Gurudatta High School, Pernamitta}{2016 -- 2020}
+    {Secondary Education}{}
+\resumeSubHeadingListEnd
+
+\section*{Achievements}
+
+\begin{itemize}
+    \item \textbf{Competed in Stem Expo} - an Ecell Hackathon against \textbf{ 120 + teams}.
+    \item Actively competed in \textbf{3+ hackathons}, developing solutions against \textbf{50+ teams} in each event.
+\item \textbf{Earned Certifications}: NPTEL (Python: \textbf{77\%}; Java: \textbf{55\%}), MongoDB, GeeksforGeeks Java Fork.
+\end{itemize}
+
+\end{document}
