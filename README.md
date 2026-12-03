@@ -1,7 +1,7 @@
 # Hi, I'm NELLURI KOUSHIK  
 
 Java Full-Stack & DevOps Engineer  
-B.Tech (3rd Year) – Computer Science  
+B.Tech (4rd Year) – Computer Science  
 Vishnu Institute of Technology (Autonomous), Bhimavaram  
 
 ---
